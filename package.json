@@ -1,0 +1,31 @@
+{
+  "name": "plosive",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "",
+  "main": "index.js",
+
+  "scripts": {
+    "save": "git add .; git commit -m 'Updated Release'; npm version patch; npm publish; git push --follow-tags;",
+    "dev": "node --watch server.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+
+
+  "author": "catpea (https://github.com/catpea)",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/catpea/plosive.git"
+  },
+  "bugs": {
+    "url": "https://github.com/catpea/plosive/issues"
+  },
+  "homepage": "https://catpea.github.io/plosive",
+  "funding": {
+    "type": "github",
+    "url": "https://github.com/sponsors/catpea"
+  }
+
+}

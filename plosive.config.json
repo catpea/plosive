@@ -1,0 +1,10 @@
+{
+  "autoTrim": {
+    "threshold": 0.01,
+    "maxSilenceMs": 500,
+    "paddingMs": 250
+  },
+  "ruler": {
+    "tickIntervalSec": 0.5
+  }
+}
